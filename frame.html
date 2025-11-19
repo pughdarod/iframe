@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div>
+     
+          <title>Page Title</title>
+          <meta charset="UTF-8" />
+          <meta name="viewport" content="width=device-width, initial-scale=1" />
+          <style>
+            * {
+              box-sizing: border-box;
+            }
+
+            body {
+              font-family: Arial;
+              margin: 0;
+            }
+
+            /* Header */
+            header {
+              padding: 60px;
+              text-align: center;
+              background: dodgerblue;
+              color: white;
+            }
+
+            /* Top navigation bar */
+            .navbar {
+              display: flex;
+              background-color:#333;
+              border:2px white solid;
+            }
+
+            /* Navigation bar links */
+            .navbar a {
+              color: white;
+              padding: 14px 20px;
+              text-decoration: none;
+              text-align: center;
+              flex-grow: 1;
+            }
+
+            /* Change color on hover */
+            .navbar a:hover {
+              background-color: #ddd;
+              color: black;
+            }
+
+            /* Column container */
+            .container {
+              display: flex;
+              flex-wrap: wrap;
+          
+            }
+
+            /* Sidebar/left column */
+            .side {
+              flex: 100%;
+              background-color: #f1f1f1;
+              padding: 20px;
+            }
+
+            /* Main column */
+            .main {
+              flex:70%;
+              background-color: white;
+              padding: 20px;
+            }
+
+
+            /* Fake image, just for this example */
+            .fakeimg {
+              background-color:#aaa ;
+              width: 30%;
+              padding: 20px;
+              height: 200px;
+            
+            }
+
+            .fake{
+            background-color:#aaa ;
+            height: 250px;
+           
+
+
+            }
+
+            .iframe{
+              width:100%;
+              height:100%;
+
+            }
+
+            /* Footer */
+            footer {
+              padding: 20px;
+              text-align: center;
+              background: #ddd;
+              flex: 100%;
+            }
+
+.btn{
+background-color:dodgerblue;
+color:white;
+border:none;
+padding:10px;
+width:200px;
+
+}
+
+
+.btn:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+            /* Responsive layout - when the screen is less than 700px wide, make the two columns stack on top of each other instead of next to each other */
+            @media screen and (max-width: 700px) {
+              .container,
+              .navbar {
+                flex-direction: column;
+              }
+            }
+          </style>
+
+          <link rel="stylesheet" href="frame.css" />
+
+        </head>
+        <body>
+          <!-- Note -->
+
+          <!-- Header -->
+          <header>
+            <h1>My Website</h1>
+            <p>just a simple <b>Website</b> 
+          </header>
+
+          <!-- Navigation Bar -->
+          <div class="navbar">
+            <a href="#">Men</a>
+            <a href="#">Women</a>
+            <a href="#">Kids</a>
+            <a href="#">Accessories</a>
+            <a href="#">Sales</a>
+                  <a href="#">Support</a>
+                        <a href="#">Search</a>
+                       
+</div>
+
+          <!-- Content Container -->
+          <div class="container">
+            <div class="side">
+              <h2>Most Wanted</h2>
+           
+              <div class="fake"><iframe class="iframe" src="05-applayout.html" > </iframe></div>
+             
+               <h2>Projects</h2>
+              <div class="fake"><iframe class="iframe" src="01-accordion.html" > </iframe></div>
+           
+              <br />
+              <div class="fake"><iframe class="iframe" src="02-carosel.html" > </iframe></div>
+          
+              
+            </div>
+              <br />
+              <div class="fake"></div>
+              <br />
+            <div class="main">
+             
+             
+              
+                
+              </p>
+              <br />
+              <h2>Projects</h2>
+              <div class="fake"><iframe class="iframe" src="template_one.html" > </iframe></div>
+          
+              
+            </div>
+<footer>
+
+            <h2>Sign up for Email Updates and Promotions</h2>
+
+          <button class="btn">Sign Up Now</button>
+           
+</footer>
+
+          </div>
+
+       
+    </div>
+  </body>
+</html>
